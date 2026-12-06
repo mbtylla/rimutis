@@ -1,19 +1,43 @@
 <?xml version='1.0' encoding='utf-8'?>
 <products>
     <product>
+        <kodas>3550833300848</kodas>
+        <ean>3550833300848</ean>
+        <stock_local>0</stock_local>
+        <stock_supplier_fast>18</stock_supplier_fast>
+        <stock_supplier_slow>0</stock_supplier_slow>
+        <total_stock>18</total_stock>
+    </product>
+    <product>
+        <kodas>3550833300930</kodas>
+        <ean>3550833300930</ean>
+        <stock_local>0</stock_local>
+        <stock_supplier_fast>60</stock_supplier_fast>
+        <stock_supplier_slow>0</stock_supplier_slow>
+        <total_stock>60</total_stock>
+    </product>
+    <product>
+        <kodas>3550833500521</kodas>
+        <ean>3550833500521</ean>
+        <stock_local>0</stock_local>
+        <stock_supplier_fast>91</stock_supplier_fast>
+        <stock_supplier_slow>0</stock_supplier_slow>
+        <total_stock>91</total_stock>
+    </product>
+    <product>
         <kodas>3550833500552</kodas>
         <ean>3550833500552</ean>
         <stock_local>0</stock_local>
-        <stock_supplier_fast>12</stock_supplier_fast>
+        <stock_supplier_fast>13</stock_supplier_fast>
         <stock_supplier_slow>0</stock_supplier_slow>
-        <total_stock>12</total_stock>
+        <total_stock>13</total_stock>
     </product>
     <product>
-        <kodas>4779030060136</kodas>
-        <ean>4779030060136</ean>
+        <kodas>4260243451465</kodas>
+        <ean>4260243451465</ean>
         <stock_local>0</stock_local>
-        <stock_supplier_fast>355</stock_supplier_fast>
+        <stock_supplier_fast>130</stock_supplier_fast>
         <stock_supplier_slow>0</stock_supplier_slow>
-        <total_stock>355</total_stock>
+        <total_stock>130</total_stock>
     </product>
 </products>
